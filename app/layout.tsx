@@ -1,10 +1,15 @@
 import './globals.css';
 import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
+import { Inter, Plus_Jakarta_Sans } from 'next/font/google';
 
-const inter = Inter({
+export const inter = Inter({
   subsets: ['latin'],
-  display: 'swap',
+  variable: '--font-inter',
+});
+
+export const jakarta = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  variable: '--font-jakarta',
 });
 
 const siteUrl = 'https://shrishyam-medical.vercel.app';
@@ -127,7 +132,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en-IN">
-      <body className={inter.className}>
+      <body className={`${inter.variable} ${jakarta.variable}`}>
         {children}
 
         <script

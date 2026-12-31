@@ -13,7 +13,7 @@ const footerLinks = [
 export function Footer() {
   return (
     <footer className="bg-slate-950 text-white">
-      <div className="mx-auto max-w-7xl px-5 py-14 sm:px-8 lg:px-10 lg:py-16">
+      <div className="mx-auto max-w-7xl px-5 py-10 sm:px-8 lg:py-12">
         <div className="grid gap-12 lg:grid-cols-[1.1fr_0.55fr_1fr]">
           <div>
             <Logo dark />

@@ -20,8 +20,8 @@ export function Logo({ dark = false }: LogoProps) {
         aria-hidden="true"
         className="shrink-0"
       >
-        <rect x="15.5" y="2" width="11" height="38" rx="5.5" fill={dark ? '#33A979' : '#15803D'} />
-        <rect x="2" y="15.5" width="38" height="11" rx="5.5" fill="#0F766E" />
+        <rect x="15.5" y="2" width="11" height="38" rx="5.5" fill={dark ? '#0b6b63' : '#0b6b63'} />
+        <rect x="2" y="15.5" width="38" height="11" rx="5.5" fill="#0b6b63" />
         <path
           d="M26.5 15.5C26.5 18.9 24.05 21.5 20.53 24.08C17.38 26.39 15.5 28.53 15.5 31.5V25.85C15.5 22.78 17.2 20.15 20.23 17.73C22.8 15.67 24.57 14.3 26.5 12.8V15.5Z"
           fill="white"
@@ -34,7 +34,7 @@ export function Logo({ dark = false }: LogoProps) {
           Shri Shyam
         </span>
         <span
-          className={`mt-1 block text-[10px] font-bold uppercase tracking-[0.19em] ${dark ? 'text-emerald-200' : 'text-emerald-700'}`}
+          className={`mt-1 block text-[10px] font-bold uppercase tracking-[0.19em] ${dark ? 'text-[#0b6b63]' : 'text-[#0b6b63]'}`}
         >
           Medical Store
         </span>

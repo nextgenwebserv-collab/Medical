@@ -10,7 +10,7 @@ const reasons = [
 
 export function WhyChooseUs() {
   return (
-    <section className="bg-emerald-950 text-white">
+    <section className="bg-[#0b6b63] text-white">
       <div className="mx-auto grid max-w-7xl gap-12 px-5 py-20 sm:px-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-24 lg:px-10 lg:py-28">
         <div>
           <div className="eyebrow eyebrow-light">

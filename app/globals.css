@@ -94,14 +94,14 @@ body {
   }
 
   .button-primary {
-    background: #15803d;
+    background: #0b6b63;
     color: #ffffff;
-    box-shadow: 0 10px 20px -10px rgba(21, 128, 61, 0.65);
+    box-shadow: 0 10px 20px -10px rgba(11, 107, 99, 0.65);
   }
 
   .button-primary:hover {
-    background: #166534;
-    box-shadow: 0 15px 24px -11px rgba(21, 128, 61, 0.8);
+    background: #095a53;
+    box-shadow: 0 15px 24px -11px rgba(11, 107, 99, 0.8);
   }
 
   .button-secondary {
@@ -111,9 +111,9 @@ body {
   }
 
   .button-secondary:hover {
-    border-color: #a7f3d0;
-    background: #ecfdf5;
-    color: #166534;
+    border-color: #99d5c5;
+    background: #f0fdfa;
+    color: #0b6b63;
   }
 
   .button-small {
@@ -125,7 +125,7 @@ body {
   .nav-link {
     position: relative;
     color: #64748b;
-    font-size: 0.82rem;
+    font-size: 0.86rem;
     font-weight: 700;
     transition: color 160ms ease;
   }
@@ -138,14 +138,14 @@ body {
     left: 0;
     height: 2px;
     border-radius: 99px;
-    background: #15803d;
+    background: #0b6b63;
     transform: scaleX(0);
     transition: transform 160ms ease;
   }
 
   .nav-link:hover,
   .nav-link.active {
-    color: #15803d;
+    color: #0b6b63;
   }
 
   .nav-link:hover::after,
@@ -636,5 +636,39 @@ body {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  #pharmacy-qr-standee,
+  #pharmacy-qr-standee * {
+    visibility: visible !important;
+  }
+
+  #pharmacy-qr-standee {
+    position: absolute !important;
+    top: 10mm;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 395px;
+    margin: 0 auto;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
   }
 }

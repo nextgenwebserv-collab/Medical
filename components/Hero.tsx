@@ -1,6 +1,19 @@
 import Image from 'next/image';
-import { ArrowRight, Check, Clock3, MessageCircle, ShieldCheck } from 'lucide-react';
+import {
+  ArrowRight,
+  ArrowUpRight,
+  BadgeCheck,
+  Check,
+  Clock3,
+  LocateFixedIcon,
+  MapIcon,
+  MapPinIcon,
+  MessageCircle,
+  Phone,
+  ShieldCheck,
+} from 'lucide-react';
 import { createWhatsAppLink } from '@/lib/whatsapp';
+import { mapsUrl } from '@/data/store';
 
 const trustPoints = [
   { label: 'Convenient ordering', icon: MessageCircle },
@@ -13,33 +26,40 @@ export function Hero() {
     <section id="home" className="hero-section relative overflow-hidden pt-[118px]">
       <div className="hero-orb hero-orb-one" />
       <div className="hero-orb hero-orb-two" />
-      <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 pb-20 sm:px-8 lg:grid-cols-[1.04fr_0.96fr] lg:gap-16 lg:px-10 lg:pb-28">
+      <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 pb-20 sm:px-8 lg:grid-cols-[1.04fr_0.96fr] lg:gap-16 lg:pb-28">
         <div className="animate-fade-up relative z-10">
-          <div className="eyebrow">
-            <span className="eyebrow-dot" /> Your trusted pharmacy
+          <div className="inline-flex items-center gap-2.5 rounded-full border border-emerald-100 bg-emerald-100 px-2.5 py-1 text-xs font-bold text-emerald-900 shadow-sm">
+            <BadgeCheck size={18} strokeWidth={2.5} className="shrink-0 text-emerald-800" />
+            Verified Licensed Pharmacy · Uttar Pradesh
           </div>
-          <h1 className="text-balance mt-6 max-w-2xl text-[3.25rem] font-semibold leading-[1.03] tracking-[-0.065em] text-slate-950 sm:text-6xl lg:text-[5.1rem]">
-            Your health,
+          <h1 className="text-balance mt-4 max-w-2xl text-[3.25rem] font-semibold leading-[1.03] tracking-[-0.065em] text-slate-950 sm:text-5xl lg:text-[4.1rem]">
+            Shri Shyam
             <br />
-            <span className="text-emerald-700">our priority.</span>
+            <span className="text-[#0b6b63]">Medical Store</span>
           </h1>
-          <p className="mt-6 max-w-xl text-lg font-medium leading-8 text-slate-600 sm:text-xl">
+          <p className="mt-6 max-w-xl text-lg font-medium leading-8 text-slate-600 sm:text-lg">
             Shri Shyam Medical Store is your neighbourhood destination for medicines, healthcare
             essentials and everyday wellness products.
+            <br />
+          </p>
+          <p className="mt-2 text-lg font-medium leading-8 text-slate-600 sm:text-lg">
+            असली दवाइयाँ · पारदर्शी दाम · पंजीकृत फार्मासिस्ट
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+            <a href="tel:+918340593996" className="button button-primary group text-white">
+              <Phone size={18} />
+              +91 8340593996
+            </a>
+
             <a
-              href={createWhatsAppLink()}
+              href={mapsUrl}
               target="_blank"
               rel="noreferrer"
-              className="button button-primary group"
+              className="button button-secondary group"
             >
-              <MessageCircle size={18} />
-              Order on WhatsApp
+              <MapPinIcon size={18} />
+              Get directions
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
-            </a>
-            <a href="#products" className="button button-secondary">
-              Explore products
             </a>
           </div>
           <div className="mt-12 flex flex-wrap gap-x-7 gap-y-4 border-t border-slate-200 pt-6">
@@ -57,11 +77,11 @@ export function Hero() {
           </div>
         </div>
         <div className="animate-fade-up-delayed relative z-10">
-          <div className="hero-image-wrap relative ml-auto max-w-[550px]">
+          <div className="hero-image-wrap relative ml-auto max-w-[480px]">
             <div className="hero-image-frame absolute -inset-3 rounded-[2.3rem] border border-emerald-200/70" />
             <div className="relative aspect-[0.91] overflow-hidden rounded-[2rem] bg-emerald-950 shadow-[0_30px_80px_-25px_rgba(15,118,110,0.45)]">
               <Image
-                src="https://images.pexels.com/photos/8657297/pexels-photo-8657297.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+                src="https://uploads.onecompiler.io/42zhuec4k/1798645377915/warehouse.webp"
                 alt="Pharmacist working in a welcoming pharmacy"
                 fill
                 priority

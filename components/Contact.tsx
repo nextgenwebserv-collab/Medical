@@ -5,7 +5,7 @@ import { createWhatsAppLink } from '@/lib/whatsapp';
 export function Contact() {
   return (
     <section id="contact" className="section-padding bg-[#f4f8f5]">
-      <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid overflow-hidden rounded-[2rem] bg-white shadow-[0_24px_80px_-40px_rgba(15,23,42,0.35)] lg:grid-cols-[1fr_0.94fr]">
           <div className="p-7 sm:p-10 lg:p-14">
             <div className="eyebrow">
