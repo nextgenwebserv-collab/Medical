@@ -46,7 +46,7 @@ export function Hero() {
             असली दवाइयाँ · पारदर्शी दाम · पंजीकृत फार्मासिस्ट
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-            <a href="tel:+918340593996" className="button button-primary group text-white">
+            <a href="tel:+919120868373" className="button button-primary group text-white">
               <Phone size={18} />
               +91 9120868373
             </a>
