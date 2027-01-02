@@ -48,7 +48,7 @@ export function Hero() {
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <a href="tel:+918340593996" className="button button-primary group text-white">
               <Phone size={18} />
-              +91 8340593996
+              +91 9120868373
             </a>
 
             <a
